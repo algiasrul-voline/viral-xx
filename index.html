@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Media Video Online</title>
+
+<style>
+body{
+    background:#111;
+    color:#fff;
+    font-family:Arial,sans-serif;
+    text-align:center;
+    margin:0;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    padding:20px;
+}
+
+video{
+    width:100%;
+    border-radius:10px;
+}
+
+.ad-banner{
+    margin:20px auto;
+    display:flex;
+    justify-content:center;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Media Video Online</h2>
+
+<video controls>
+    <source src="https://cdn.videy.co/VIDEO_ID.mp4" type="video/mp4">
+</video>
+
+<!-- Banner Iklan -->
+<div class="ad-banner">
+<script>
+atOptions = {
+    'key' : '418a241192f0b1b5207b08cf8bec4531',
+    'format' : 'iframe',
+    'height' : 50,
+    'width' : 320,
+    'params' : {}
+};
+</script>
+<script src="https://stuffmadame.com/418a241192f0b1b5207b08cf8bec4531/invoke.js"></script>
+</div>
+
+</div>
+
+</body>
+</html>
+
+<header>
+MEDIA VIDEO ONLINE
+</header>
+
+<div class="container">
+
+<video id="player" controls>
+    <source id="videoSource"
+        src="https://cdn.videy.co/PZ8K8MV31.mp4"
+        type="video/mp4">
+</video>
+
+<br><br>
+
+<input id="videoId" placeholder="Masukkan ID Video Videy">
+
+<button onclick="loadVideo()">Putar Video</button>
+
+</div>
+
+<script>
+function loadVideo(){
+
+    let id=document.getElementById("videoId").value.trim();
+
+    if(id===""){
+        alert("Masukkan ID video.");
+        return;
+    }
+
+    let url="https://cdn.videy.co/"+id+".mp4";
+
+    document.getElementById("videoSource").src=url;
+
+    let player=document.getElementById("player");
+    player.load();
+    player.play();
+
+}
+</script>
+
+</body>
+</html>
